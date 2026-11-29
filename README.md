@@ -21,7 +21,7 @@ I'm a Flutter developer building production apps for startups and growing teams.
 ## Experience
 
 **Flutter App Developer** — [Softvence Agency](https://softvence.agency/)
-`Dec 2025 – Aug 2026 · 9 months`
+`1 Year`
 
 Built and maintained cross-platform mobile apps using Flutter. Focused on clean architecture, performance, and responsive UI.
 
